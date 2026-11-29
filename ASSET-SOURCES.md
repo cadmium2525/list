@@ -1,5 +1,9 @@
 # 画像と紹介文の出典
 
+## 絶対に勝つな。 / DON'T WIN.
+
+[ゲーム本体](https://cadmium2525.github.io/marubatsu/)で収録したタイトル画面と、ステージ10の盤面を横長に組み合わせました。
+
 ## 天空パルクール SKY STAIRS RUSH
 
 [ゲーム本体](https://cadmium2525.github.io/parkour/)のタイトル画面を横長で収録し、メニューボタンを非表示にしてロゴと大階段を掲載画像にしました。

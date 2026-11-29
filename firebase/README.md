@@ -207,3 +207,5 @@
 2026-11-22: 第44作 CHAIN SLASH（issen）を集計対象に追加。公式 Rules API の検証と公開後の照合に成功。公開ルールセット 964e32b7-ebd6-46c5-9fa9-270207dbcc84、SHA256 4af91f2f57a16a2e34464074573a8aff2d568e2af0e3003ef01a96b8d6d72de9。
 
 2026-11-23: 第45作 天空パルクール SKY STAIRS RUSH（parkour）を集計対象に追加。公式 Rules API の検証と公開後の照合に成功。公開ルールセット f1c7c696-ed43-41a6-bb1f-a1b154b9909f、SHA256 e3f5d5b76b983267edb2f4b39af6158568fa353880501644f3e9fb7971e51de5。
+
+2026-11-29: 第46作 絶対に勝つな。（marubatsu）を集計対象に追加。公式 Rules API の検証と公開後の照合に成功。公開ルールセット ea194a66-4daa-4229-babf-81b00041f77d、SHA256 910ea2458d9988160e41f61d5393776e57af39dbcfc050b54e55e820e1e3a68d。

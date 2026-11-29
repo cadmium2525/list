@@ -518,5 +518,16 @@ window.CADMIUM_PROJECTS = [
     github: 'https://github.com/cadmium2525/parkour',
     image: 'assets/parkour-cover.webp', imageAlt: '霧が漂う山々の間にのびる大階段と、天空パルクールのタイトル',
     color: '#233641', coverStyle: 'illustration'
+  },
+  {
+    order: 46, slug: 'marubatsu', kind: 'game',
+    title: "絶対に勝つな。 / DON'T WIN.", reading: 'ぜったいにかつなどんとうぃん',
+    subtitle: 'あなたを勝たせようとするAIに、負けてください。',
+    description: 'CPUの×を3つ揃えさせる、逆転思考のマルバツパズル。あなたを勝たせようとするWINは、○を移動させたり、盤面の○と×を反転させたりする。20ステージでWINの癖を読み、負け方を見つけよう。',
+    tags: ['パズル', 'マルバツ', '頭脳戦'],
+    url: 'https://cadmium2525.github.io/marubatsu/',
+    github: 'https://github.com/cadmium2525/marubatsu',
+    image: 'assets/marubatsu-cover.webp', imageAlt: '絶対に勝つな。のタイトル、AIのWINの顔と、青い丸と赤いバツが並んだ盤面',
+    color: '#f6f6f4', coverStyle: 'illustration'
   }
 ];
