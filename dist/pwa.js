@@ -30,7 +30,19 @@
   if ('serviceWorker' in navigator && window.isSecureContext && location.protocol !== 'file:') {
     (async () => {
       try {
-        await navigator.serviceWorker.register('./sw.js', {scope:'./', updateViaCache:'none'});
+        const registration = await navigator.serviceWorker.register('./sw.js', {scope:'./', updateViaCache:'none'});
+        let checking = false;
+        const checkForUpdate = async () => {
+          if (checking || document.hidden || !navigator.onLine || !registration.active || registration.installing) return;
+          checking = true;
+          try { await registration.update(); }
+          catch { /* Keep the installed gallery when the update server is unreachable. */ }
+          finally { checking = false; }
+        };
+        document.addEventListener('visibilitychange', checkForUpdate);
+        window.addEventListener('online', checkForUpdate);
+        window.addEventListener('pageshow', event => { if (event.persisted) checkForUpdate(); });
+        checkForUpdate();
         await navigator.serviceWorker.ready;
         offlineStatus.textContent = 'この端末に一覧を保存しました。オフラインでも作品を探せます。';
       } catch (error) {

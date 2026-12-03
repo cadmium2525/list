@@ -8,8 +8,11 @@ const BASE_PATH = new URL(SCOPE).pathname;
 const precacheUrls = new Set(PRECACHE.map(path => new URL(path, SCOPE).href));
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(PRECACHE.map(path => new Request(new URL(path, SCOPE), {cache:'reload'})))));
-  // An existing tab continues with its current version until it is closed.
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.addAll(PRECACHE.map(path => new Request(new URL(path, SCOPE), {cache:'reload'})));
+    await self.skipWaiting();
+  })());
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
@@ -21,27 +24,16 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== new URL(SCOPE).origin || !url.pathname.startsWith(BASE_PATH)) return;
-  if (request.mode === 'navigate' && (url.pathname === BASE_PATH || url.href.split('?')[0] === INDEX_URL)) {
-    event.respondWith((async () => {
-      const cache = await caches.open(CACHE_NAME);
-      try {
-        const response = await fetch(request);
-        if (response.ok) await cache.put(INDEX_URL, response.clone());
-        if (response.ok) return response;
-        return (await cache.match(INDEX_URL)) || response;
-      } catch {
-        return (await cache.match(INDEX_URL)) || Response.error();
-      }
-    })());
-    return;
-  }
-  if (!precacheUrls.has(url.href.split('?')[0])) return;
+  // Serve the document and its scripts from the same installed release.
+  const pathUrl = url.origin + url.pathname;
+  const key = request.mode === 'navigate' && url.pathname === BASE_PATH ? INDEX_URL : pathUrl;
+  if (!precacheUrls.has(key)) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
-    const cached = await cache.match(url.href.split('?')[0]);
+    const cached = await cache.match(key);
     if (cached) return cached;
     const response = await fetch(request);
-    if (response.ok) await cache.put(url.href.split('?')[0], response.clone());
+    if (response.ok) await cache.put(key, response.clone());
     return response;
   })());
 });

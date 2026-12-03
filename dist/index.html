@@ -3,6 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    // The previous worker can still be serving the old pwa.js during an upgrade.
+    if ('serviceWorker' in navigator) {
+      const workers = navigator.serviceWorker;
+      let controller = workers.controller;
+      const refreshOnUpgrade = () => {
+        const next = workers.controller;
+        if (controller && next && next !== controller) location.reload();
+        controller = next;
+      };
+      workers.addEventListener('controllerchange', refreshOnUpgrade);
+      window.addEventListener('pageshow', refreshOnUpgrade);
+    }
+  </script>
   <meta name="theme-color" content="#f6f5ef">
   <meta name="description" content="ひらめきを、あそびに。cadmium2525がつくったWebゲームとツールの作品ギャラリー。イラストを眺めながら、タグやキーワードでお気に入りを探そう。">
   <meta property="og:title" content="CADMIUM — あそびのアトリエ">
