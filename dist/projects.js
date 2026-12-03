@@ -529,5 +529,16 @@ window.CADMIUM_PROJECTS = [
     github: 'https://github.com/cadmium2525/marubatsu',
     image: 'assets/marubatsu-cover.webp', imageAlt: '絶対に勝つな。のタイトル、AIのWINの顔と、青い丸と赤いバツが並んだ盤面',
     color: '#f6f6f4', coverStyle: 'illustration'
+  },
+  {
+    order: 47, slug: 'human', kind: 'game',
+    title: 'ヒトそだて', reading: 'ひとそだて',
+    subtitle: 'ミルクを飲んだあの子が、いつか白髪のロッカーに。',
+    description: '赤ちゃんにミルクをあげ、夜はふとんをしいて、ドット絵の小さな家でひとりの人生を見守る育成ゲーム。現実と同じように時間が流れ、どんなお世話や遊びを選んだかで、誕生から老年までに出会える姿は87種類。結婚して子どもが生まれたら、次の世代も育てられる。',
+    tags: ['育成', 'シミュレーション', 'ドット絵'],
+    url: 'https://cadmium2525.github.io/human/',
+    github: 'https://github.com/cadmium2525/human',
+    image: 'assets/human-cover.webp', imageAlt: 'ヒトそだてのタイトルの下に、赤ちゃんから白髪のギタリストまで5人のドット絵が並ぶ',
+    color: '#fff4dd', coverStyle: 'illustration'
   }
 ];

@@ -1,7 +1,7 @@
 'use strict';
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = 'cadmium-gallery-' + encodeURIComponent(new URL(SCOPE).pathname) + '-';
-const CACHE_NAME = CACHE_PREFIX + 'd8f1b2db64d442a6';
+const CACHE_NAME = CACHE_PREFIX + '423ad694e2fdd5f4';
 const PRECACHE = [
   "./",
   "./app.js",
@@ -27,6 +27,7 @@ const PRECACHE = [
   "./assets/guchitter-cover.webp",
   "./assets/hokorichan-cover.webp",
   "./assets/horse10-000-cover.webp",
+  "./assets/human-cover.webp",
   "./assets/icons/apple-touch-icon.png",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
