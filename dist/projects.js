@@ -540,5 +540,49 @@ window.CADMIUM_PROJECTS = [
     github: 'https://github.com/cadmium2525/human',
     image: 'assets/human-cover.webp', imageAlt: 'ヒトそだてのタイトルの下に、赤ちゃんから白髪のギタリストまで5人のドット絵が並ぶ',
     color: '#fff4dd', coverStyle: 'illustration'
+  },
+  {
+    order: 48, slug: 'Major-battle', kind: 'game',
+    title: 'メジャーバトル', reading: 'めじゃーばとる',
+    subtitle: 'あと1cm伸ばせば、急所に届く。',
+    description: '敵までの距離を目で測り、ドラッグでメジャーを伸ばして振り下ろす。先端が急所から1.5cm以内なら威力は3倍。「あと何cm」の表示を頼りに、次の一振りを合わせよう。',
+    tags: ['アクション', '目測', 'スコアアタック'],
+    url: 'https://cadmium2525.github.io/Major-battle/',
+    github: 'https://github.com/cadmium2525/Major-battle',
+    image: 'assets/major-battle-cover.webp', imageAlt: '黄色い背景にメジャーバトルのロゴと、目盛りを伸ばした赤い巻き尺',
+    color: '#ffd21f', coverStyle: 'illustration'
+  },
+  {
+    order: 49, slug: 'earphone', kind: 'game',
+    title: 'イヤホン、からまる。', reading: 'いやほんからまる',
+    subtitle: '20秒で、どれだけ解きにくくできる？',
+    description: 'カバンの中のイヤホンを指でつまみ、コードの山やカギの輪にくぐらせよう。20秒たったら持ち主にバトンタッチ。持ち主がほどくのに手こずるほど記録が伸び、自分の指でほどき直すこともできる。',
+    tags: ['3D', '物理', 'スコアアタック'],
+    url: 'https://cadmium2525.github.io/earphone/',
+    github: 'https://github.com/cadmium2525/earphone',
+    image: 'assets/earphone-cover.webp', imageAlt: 'バス停でイヤホンをつけたキャラクターと「イヤホン、からまる。」のタイトル',
+    color: '#ffcc96', coverStyle: 'illustration'
+  },
+  {
+    order: 50, slug: 'unko-snake', kind: 'game',
+    title: 'うんこスネーク', reading: 'うんこすねーく',
+    subtitle: 'さっき出したうんこが、帰り道をふさいでる。',
+    description: 'スワイプでヘビを動かし、エサを食べると体と便意が育つ。うんこを出せば体は短くなるけれど、しっぽの跡には障害物が残る。逃げ道がなくなったら、おならジャンプで飛び越えよう。',
+    tags: ['アクション', 'スコアアタック', 'スネーク'],
+    url: 'https://cadmium2525.github.io/unko-snake/',
+    github: 'https://github.com/cadmium2525/unko-snake',
+    image: 'assets/unko-snake-cover.webp', imageAlt: 'うんこスネークのロゴと、リンゴやうんこの間を緑のヘビが進む盤面',
+    color: '#ffeed1', coverStyle: 'illustration'
+  },
+  {
+    order: 51, slug: 'kachimori', kind: 'game',
+    title: 'カチモリ - ドル箱メダル詰め', reading: 'かちもりどるばこめだるづめ',
+    subtitle: 'あと1枚、そのすき間に入る？',
+    description: 'メダルをつまんで立てたり、斜めに重ねて木の葉積みにしたりしながら、ドル箱に詰めていく物理パズル。箱をトントンとたたいてすき間を作ろう。1枚でもこぼれたら、計数機が箱の中の枚数を数えてくれる。',
+    tags: ['パズル', '物理', 'シミュレーション'],
+    url: 'https://cadmium2525.github.io/kachimori/',
+    github: 'https://github.com/cadmium2525/kachimori',
+    image: 'assets/kachimori-cover.webp', imageAlt: '「カチモリ」のタイトルと、銀色のメダルをぎっしり詰めた赤いドル箱',
+    color: '#30191d', coverStyle: 'illustration'
   }
 ];

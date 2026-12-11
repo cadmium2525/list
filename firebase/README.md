@@ -211,3 +211,5 @@
 2026-11-29: 第46作 絶対に勝つな。（marubatsu）を集計対象に追加。公式 Rules API の検証と公開後の照合に成功。公開ルールセット ea194a66-4daa-4229-babf-81b00041f77d、SHA256 910ea2458d9988160e41f61d5393776e57af39dbcfc050b54e55e820e1e3a68d。
 
 2026-12-03: 第47作 ヒトそだて（human）を集計対象に追加。公式 Rules API で検証し、公開後のソースを照合。公開ルールセット 58651db3-2853-4f5a-9da5-8881123c1f8f、SHA256 0ca6bd7e5eb05dc89c88b8415a476cc51bea6642603135c136185cda2289fc2b。
+
+2026-12-12: 第48〜51作（Major-battle、earphone、unko-snake、kachimori）を集計対象に追加。公式 Rules API で検証し、公開後のソースを照合。公開ルールセット 27644b3c-b354-4c6e-abbe-849944705592、SHA256 36d992afc4187dff04a5cf838f378613a65e027ad84a3dffe3b7ffa08cd8f0c1。

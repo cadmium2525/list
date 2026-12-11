@@ -1,5 +1,21 @@
 # 画像と紹介文の出典
 
+## メジャーバトル
+
+[ゲームのタイトルロゴ](https://cadmium2525.github.io/Major-battle/)と[公式アイコン](https://cadmium2525.github.io/Major-battle/icons/icon.svg)を横長に配置しました。
+
+## イヤホン、からまる。
+
+[ゲームのタイトル画面](https://cadmium2525.github.io/earphone/)を横長で撮影し、バス停のキャラクターとロゴを掲載しました。
+
+## うんこスネーク
+
+[公式の共有画像](https://cadmium2525.github.io/unko-snake/ogp.png)をWebPに変換しました。
+
+## カチモリ - ドル箱メダル詰め
+
+[公式の共有画像](https://cadmium2525.github.io/kachimori/og.png)をWebPに変換しました。
+
 ## ヒトそだて
 
 [ゲーム本体](https://cadmium2525.github.io/human/)のドット絵から、赤ちゃん、おえかきっ子、バンドマン、ロックスター、生涯現役ロッカーを成長順に並べて掲載画像を作成しました。

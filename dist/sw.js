@@ -1,7 +1,7 @@
 'use strict';
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = 'cadmium-gallery-' + encodeURIComponent(new URL(SCOPE).pathname) + '-';
-const CACHE_NAME = CACHE_PREFIX + 'bf789c8442cb83bf';
+const CACHE_NAME = CACHE_PREFIX + 'aecd7bebeb9cd78f';
 const PRECACHE = [
   "./",
   "./app.js",
@@ -19,6 +19,7 @@ const PRECACHE = [
   "./assets/command-cover.webp",
   "./assets/crab-sumo-cover.webp",
   "./assets/donburi-maker-cover.webp",
+  "./assets/earphone-cover.webp",
   "./assets/endless-monsters-cover.webp",
   "./assets/favicon.svg",
   "./assets/garbage-truck-cover.webp",
@@ -35,9 +36,11 @@ const PRECACHE = [
   "./assets/infographic-cover.webp",
   "./assets/ishikoro-cover.webp",
   "./assets/issen-cover.webp",
+  "./assets/kachimori-cover.webp",
   "./assets/kanji-tower-cover.webp",
   "./assets/katsuo-cover.webp",
   "./assets/leaf-stream-cover.webp",
+  "./assets/major-battle-cover.webp",
   "./assets/marubatsu-cover.webp",
   "./assets/mato-cover.webp",
   "./assets/mic-cover.webp",
@@ -58,6 +61,7 @@ const PRECACHE = [
   "./assets/sumaraku-cover.webp",
   "./assets/the-menko-cover.webp",
   "./assets/tomoshibi-cover.webp",
+  "./assets/unko-snake-cover.webp",
   "./index.html",
   "./manifest.webmanifest",
   "./mascot.css",
